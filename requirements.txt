@@ -1,0 +1,14 @@
+# for the logo image
+Pillow>=10.0.0
+
+# in case tkinter isn't installed (it usually is)
+tk>=0.1.0
+
+# note about built-in modules used in this project:
+# The following modules are part of Python standard library but are listed here
+# for documentation purposes. They should be available in any complete Python installation:
+# -tkinter (GUI framework)
+# -tkinter.messagebox (dialog boxes)
+# -copy (object copying utilities)  
+# -sys (system-specific parameters)
+# -os (operating system interface)
